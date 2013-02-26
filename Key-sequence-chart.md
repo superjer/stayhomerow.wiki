@@ -1,0 +1,1 @@
+![stayhomerow chart](http://www.superjer.com/lies/stayhomerow-920.png)
